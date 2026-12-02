@@ -264,6 +264,10 @@ h1 {
   grid-template-columns: 122px minmax(0, 1fr);
 }
 
+.news-timeline .timeline-row[hidden] {
+  display: none;
+}
+
 .timeline-date {
   font-size: 13px;
   font-weight: 700;
